@@ -94,7 +94,9 @@ python client_patch.py
 ```
 
 
-## 📊 Data and Case Study
+## 📊 Dataset, Case Study, and Challenge
 
-The folder data/case_study/ provides example build results (e.g., x86→ARM full repair) used in Section 5 of the paper for qualitative analysis.
+Download the Build-bench dataset from [Hugging Face](https://huggingface.co/datasets/zcyyc/build-bench/tree/main). The [`data/case_study/`](data/case_study/) directory contains the `texmath` example discussed in Section 5 of the paper.
+
+The dataset is also part of the Build-bench Challenge. Visit the [challenge website](https://matrix.cstcloud.cn/build-bench/data-downloads.html?lang=zh) for challenge data and updates.
 
