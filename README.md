@@ -98,5 +98,5 @@ python client_patch.py
 
 Download the Build-bench dataset from [Hugging Face](https://huggingface.co/datasets/zcyyc/build-bench/tree/main). The [`data/case_study/`](data/case_study/) directory contains the `texmath` example discussed in Section 5 of the paper.
 
-The dataset is also part of the Build-bench Challenge. Visit the [challenge website](https://matrix.cstcloud.cn/build-bench/data-downloads.html?lang=zh) for challenge data and updates.
+The dataset is also part of the Build-bench Challenge. Visit the [challenge website](https://matrix.cstcloud.cn/build-bench/data-downloads.html) for challenge data and updates.
 
